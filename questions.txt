@@ -1,15 +1,10 @@
-What does CPU stand for?|Central Processing Unit|Computer Personal Unit|Central Program Utility|Control Processing User|A
-Which keyword defines a function in Python?|function|define|def|fun|C
-Which data type stores True or False?|String|Boolean|Integer|Float|B
-Which symbol is used for comments in Python?|//|#|/* */|--|B
-What is the extension of Python files?|.html|.java|.py|.css|C
-Which function displays output in Python?|input()|print()|display()|output()|B
-Which keyword starts a conditional statement?|for|while|if|def|C
-Which operator checks equality in Python?|=|!=|==|>=|C
-Which collection stores ordered items and allows duplicates?|Set|Dictionary|Tuple|List|D
-What does RAM stand for?|Read Access Memory|Random Access Memory|Run Active Memory|Read Active Module|B
-Which keyword is used to repeat code while a condition is true?|if|for|while|def|C
-Which function converts a value to an integer?|str()|float()|int()|bool()|C
-Which method converts a string to lowercase?|upper()|lower()|title()|strip()|B
-Which Python keyword is used to exit a loop?|skip|stop|break|return|C
-Which symbol is used for multiplication in Python?|+|/|*|%|C
+What does CPU stand for?|Central Processing Unit
+What does RAM stand for?|Random Access Memory
+What does ROM stand for?|Read Only Memory
+What is the brain of the computer?|CPU
+What does HTML stand for?|HyperText Markup Language
+What is the extension of a Python file?|.py
+Which programming language is used for web development?|JavaScript
+What does IDE stand for?|Integrated Development Environment
+What symbol is used for comments in Python?|#
+What function displays output in Python?|print()

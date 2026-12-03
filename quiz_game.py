@@ -23,29 +23,20 @@ def load_questions(path):
 
             parts = line.strip().split("|")
 
-            # Skip lines that do not have exactly 6 fields
-            if len(parts) != 6:
+            # Skip lines that do not have exactly 2 fields
+            if len(parts) != 2:
                 continue
 
-            question_text = parts[0]
+            question_text = parts[0].strip()
+            correct_answer = parts[1].strip()
 
-            options = {
-                "A": parts[1],
-                "B": parts[2],
-                "C": parts[3],
-                "D": parts[4]
-            }
-
-            correct_answer = parts[5].strip().upper()
-
-            # Skip questions with an invalid correct answer
-            if correct_answer not in options:
+            # Skip empty questions or answers
+            if not question_text or not correct_answer:
                 continue
 
-            # Store each valid question once
+            # Store each question as a dictionary
             question = {
                 "question": question_text,
-                "options": options,
                 "answer": correct_answer
             }
 
@@ -61,23 +52,12 @@ def ask_question(q):
     print(q["question"])
     print()
 
-    for letter, option in q["options"].items():
-        print(f"{letter}. {option}")
-
     correct_answer = q["answer"].strip().lower()
 
-    # Validate the player's answer
-    while True:
+    user_answer = input("Your answer: ")
+    user_answer = user_answer.strip().lower()
 
-        user_answer = input("Your answer (A/B/C/D): ")
-        user_answer = user_answer.strip().lower()
-
-        if user_answer in ["a", "b", "c", "d"]:
-            break
-
-        print("Invalid choice. Please enter A, B, C or D.")
-
-    # Check the answer
+    # Compare answers without considering case or extra spaces
     if user_answer == correct_answer:
         print("Correct!")
         return True
@@ -160,12 +140,16 @@ def main():
     # Calculate results
     end_time = time.time()
     total_time = end_time - start_time
+
     print(f"Time taken: {total_time:.2f} seconds")
-    
+
     percentage = (score / amount) * 100
+
     # Save player's score
     with open("scores.txt", "a", encoding="utf-8") as file:
-        file.write(f"{player_name}|{score}|{amount}|{percentage:.1f}\n")
+        file.write(
+            f"{player_name}|{score}|{amount}|{percentage:.1f}\n"
+        )
 
     print()
     print("==============================")
@@ -204,14 +188,7 @@ def main():
 
             print()
             print("Question:", question["question"])
-
-            correct_letter = question["answer"]
-
-            print("Correct answer:")
-            print(
-                correct_letter + ".",
-                question["options"][correct_letter]
-            )
+            print("Correct answer:", question["answer"])
 
 
 # STAGE 6: Play again functionality
