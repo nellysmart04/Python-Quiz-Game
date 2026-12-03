@@ -13,18 +13,20 @@ def welcome():
 
 
 # STAGE 2: Load questions from the file
+
 def load_questions(path):
 
     questions = []
 
     with open(path, "r", encoding="utf-8") as file:
 
-        for line in file:
+        for line_number, line in enumerate(file, start=1):
 
             parts = line.strip().split("|")
 
-            # Skip lines that do not have exactly 2 fields
+            # Check that the line contains exactly 2 fields
             if len(parts) != 2:
+                print(f"Warning: Skipping invalid line {line_number}.")
                 continue
 
             question_text = parts[0].strip()
@@ -32,9 +34,9 @@ def load_questions(path):
 
             # Skip empty questions or answers
             if not question_text or not correct_answer:
+                print(f"Warning: Empty question or answer on line {line_number}.")
                 continue
 
-            # Store each question as a dictionary
             question = {
                 "question": question_text,
                 "answer": correct_answer
@@ -43,6 +45,7 @@ def load_questions(path):
             questions.append(question)
 
     return questions
+
 
 
 # STAGE 3: Display questions and check answers
