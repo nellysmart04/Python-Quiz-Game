@@ -1,0 +1,98 @@
+
+{
+    "decks": [
+        {
+            "name": "Python Programming",
+            "description": "Test your knowledge of Python programming.",
+            "questions": [
+                {
+                    "text": "What is the correct file extension for Python files?",
+                    "answer": ".py",
+                    "choices": [".java", ".py", ".html", ".cpp"]
+                },
+                {
+                    "text": "Which keyword is used to define a function in Python?",
+                    "answer": "def",
+                    "choices": ["function", "define", "def", "fun"]
+                },
+                {
+                    "text": "What does the len() function do?",
+                    "answer": "Returns the number of items",
+                    "choices": [
+                        "Deletes an item",
+                        "Returns the number of items",
+                        "Sorts a list",
+                        "Creates a variable"
+                    ]
+                },
+                {
+                    "text": "Which data type stores True or False?",
+                    "answer": "bool",
+                    "choices": ["int", "str", "float", "bool"]
+                },
+                {
+                    "text": "What symbol is used for comments in Python?",
+                    "answer": "#",
+                    "choices": ["//", "#", "/*", "--"]
+                },
+                {
+                    "text": "What is the output of print(2 ** 3)?",
+                    "answer": "8"
+                },
+                {
+                    "text": "Which keyword is used to create a loop over a sequence?",
+                    "answer": "for"
+                }
+            ]
+        },
+        {
+            "name": "Computer Fundamentals",
+            "description": "Test your knowledge of computers and technology.",
+            "questions": [
+                {
+                    "text": "What does CPU stand for?",
+                    "answer": "Central Processing Unit",
+                    "choices": [
+                        "Central Processing Unit",
+                        "Computer Personal Unit",
+                        "Central Program Utility",
+                        "Control Processing User"
+                    ]
+                },
+                {
+                    "text": "Which component is known as the brain of the computer?",
+                    "answer": "CPU",
+                    "choices": ["RAM", "Monitor", "CPU", "Keyboard"]
+                },
+                {
+                    "text": "What does RAM stand for?",
+                    "answer": "Random Access Memory",
+                    "choices": [
+                        "Read Access Memory",
+                        "Random Access Memory",
+                        "Run Active Memory",
+                        "Rapid Application Module"
+                    ]
+                },
+                {
+                    "text": "Which of these is an operating system?",
+                    "answer": "Windows",
+                    "choices": ["Microsoft Word", "Windows", "Google Chrome", "Python"]
+                },
+                {
+                    "text": "What is the main function of a keyboard?",
+                    "answer": "Input",
+                    "choices": ["Output", "Storage", "Processing", "Input"]
+                },
+                {
+                    "text": "What does SSD stand for?",
+                    "answer": "Solid State Drive"
+                },
+                {
+                    "text": "Which device displays visual information from a computer?",
+                    "answer": "Monitor"
+                }
+            ]
+        }
+    ]
+}
