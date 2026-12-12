@@ -61,6 +61,7 @@ assert isinstance(progress, dict)
 print("PASSED: Progress data loaded.")
 
 
+
 # TEST 5: Save a quiz result
 print("\nTEST 5: Saving player results")
 
@@ -71,13 +72,29 @@ test_result = {
     "date": "2026-12-05T22:00:00"
 }
 
+# Check how many results already exist
+progress_before = load_progress()
+
+existing_results = progress_before.get(
+    "Foundation Test", {}
+).get("results", [])
+
+previous_count = len(existing_results)
+
+# Save a new result
 save_result("Foundation Test", test_result)
 
-progress = load_progress()
+# Load progress again
+progress_after = load_progress()
 
-assert "Foundation Test" in progress
-assert len(progress["Foundation Test"]["results"]) == 1
+assert "Foundation Test" in progress_after
+
+new_results = progress_after["Foundation Test"]["results"]
+
+# Confirm exactly one new result was added
+assert len(new_results) == previous_count + 1
+
+# Confirm the saved result matches what we submitted
+assert new_results[-1] == test_result
 
 print("PASSED: Player result saved successfully.")
-
-print("\n========== ALL TESTS COMPLETED ==========")

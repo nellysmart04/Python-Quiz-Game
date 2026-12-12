@@ -1,4 +1,3 @@
-
 {
     "decks": [
         {
@@ -8,12 +7,22 @@
                 {
                     "text": "What is the correct file extension for Python files?",
                     "answer": ".py",
-                    "choices": [".java", ".py", ".html", ".cpp"]
+                    "choices": [
+                        ".java",
+                        ".py",
+                        ".html",
+                        ".cpp"
+                    ]
                 },
                 {
                     "text": "Which keyword is used to define a function in Python?",
                     "answer": "def",
-                    "choices": ["function", "define", "def", "fun"]
+                    "choices": [
+                        "function",
+                        "define",
+                        "def",
+                        "fun"
+                    ]
                 },
                 {
                     "text": "What does the len() function do?",
@@ -28,12 +37,22 @@
                 {
                     "text": "Which data type stores True or False?",
                     "answer": "bool",
-                    "choices": ["int", "str", "float", "bool"]
+                    "choices": [
+                        "int",
+                        "str",
+                        "float",
+                        "bool"
+                    ]
                 },
                 {
                     "text": "What symbol is used for comments in Python?",
                     "answer": "#",
-                    "choices": ["//", "#", "/*", "--"]
+                    "choices": [
+                        "//",
+                        "#",
+                        "/*",
+                        "--"
+                    ]
                 },
                 {
                     "text": "What is the output of print(2 ** 3)?",
@@ -62,7 +81,12 @@
                 {
                     "text": "Which component is known as the brain of the computer?",
                     "answer": "CPU",
-                    "choices": ["RAM", "Monitor", "CPU", "Keyboard"]
+                    "choices": [
+                        "RAM",
+                        "Monitor",
+                        "CPU",
+                        "Keyboard"
+                    ]
                 },
                 {
                     "text": "What does RAM stand for?",
@@ -77,12 +101,22 @@
                 {
                     "text": "Which of these is an operating system?",
                     "answer": "Windows",
-                    "choices": ["Microsoft Word", "Windows", "Google Chrome", "Python"]
+                    "choices": [
+                        "Microsoft Word",
+                        "Windows",
+                        "Google Chrome",
+                        "Python"
+                    ]
                 },
                 {
                     "text": "What is the main function of a keyboard?",
                     "answer": "Input",
-                    "choices": ["Output", "Storage", "Processing", "Input"]
+                    "choices": [
+                        "Output",
+                        "Storage",
+                        "Processing",
+                        "Input"
+                    ]
                 },
                 {
                     "text": "What does SSD stand for?",
@@ -91,6 +125,62 @@
                 {
                     "text": "Which device displays visual information from a computer?",
                     "answer": "Monitor"
+                }
+            ]
+        },
+        {
+            "name": "smart",
+            "description": "Questions downloaded from Open Trivia Database. Difficulty: Medium.",
+            "questions": [
+                {
+                    "text": "Which of these is NOT an album released by The Beatles?",
+                    "answer": "The Wall",
+                    "choices": [
+                        "Magical Mystery Tour",
+                        "The Wall",
+                        "Abbey Road",
+                        "Revolver"
+                    ]
+                },
+                {
+                    "text": "What are the names of the Ice Climbers in the video game Ice Climber?",
+                    "answer": "Popo and Nana",
+                    "choices": [
+                        "Popo and Nana",
+                        "Popo and Nina",
+                        "Papi and Nana",
+                        "Papi and Nina"
+                    ]
+                },
+                {
+                    "text": "Toby Fox's \"Megalovania\" was first used where?",
+                    "answer": "Radiation's Earthbound Halloween Hack",
+                    "choices": [
+                        "Mother: Cognitive Dissonance",
+                        "Homestuck: [S] Wake",
+                        "Radiation's Earthbound Halloween Hack",
+                        "Undertale"
+                    ]
+                },
+                {
+                    "text": "In what year did the First World War end?",
+                    "answer": "1918",
+                    "choices": [
+                        "1916",
+                        "1918",
+                        "1912",
+                        "1914"
+                    ]
+                },
+                {
+                    "text": "Who was the Roman god of fire?",
+                    "answer": "Vulcan",
+                    "choices": [
+                        "Jupiter",
+                        "Mercury",
+                        "Vulcan",
+                        "Apollo"
+                    ]
                 }
             ]
         }
